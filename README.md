@@ -73,9 +73,4 @@ HidroApp aims to democratize precision farming. By using **h2-structured educati
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
-```
 
----
-
-
-```
